@@ -5,8 +5,8 @@ date:   2026-06-03
 categories: video reasoning qa
 comments: true
 authors: C Xu, Z Ye, S Wu, W Li, Z Wang, Z Xia, L Lu, <b>P Maneriker</b>, F Du, M Li, H Liu
-conf: CVPR 2026 (to appear)
-link: tbd
+conf: CVPR 2026
+link: https://openaccess.thecvf.com/content/CVPR2026/papers/Xu_Towards_Sparse_Video_Understanding_and_Reasoning_CVPR_2026_paper.pdf
 tags-main: rl qa video
 ---
 

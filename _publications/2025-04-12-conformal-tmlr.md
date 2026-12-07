@@ -5,7 +5,7 @@ date:   2025-04-12
 categories: conformal graph benchmark
 comments: true
 authors: <b>P Maneriker&#42;</b>, A T. Vadlamani&#42;, A Srinivasan, Y He, A Payani, S Parthasarathy
-conf: TMLR 2025 (to appear)
+conf: TMLR 2025
 pagespecial: (&#42;shared first authorship)
 link: https://openreview.net/forum?id=Ed1DBB3sBQ
 tags-main: conformal graph benchmark
