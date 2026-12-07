@@ -4,7 +4,7 @@ title: CV
 permaink: /CV/
 ---
 
-(Last updated): Mar '26
+(Last updated): Dec '26
 
 **[CV][cv full]**
 
